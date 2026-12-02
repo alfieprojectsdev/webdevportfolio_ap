@@ -14,7 +14,7 @@ Static portfolio website showcasing Alfie Pelicano's web development projects. P
 ### Featured Projects
 
 The site currently showcases:
-- **PipetGo** - RFQ-based B2B lab services marketplace (not e-commerce) supporting three pricing modes (QUOTE_REQUIRED, FIXED, HYBRID) with multi-role authorization (In Production / UAT)
+- **B2B Services Marketplace** (private repo) - RFQ-based B2B services marketplace (not e-commerce) supporting three pricing modes (QUOTE_REQUIRED, FIXED, HYBRID) with multi-role authorization (In Production / UAT)
 - **Carpool Coordinator** - Community carpooling platform (In Production)
 - **Window Cards Generator** - Math worksheet generator (In Production)
 - **Washboard** - Car wash queue/booking system (In Production)
@@ -292,7 +292,6 @@ Types:
 
 **Recent examples:**
 ```
-chore: set PipetGo status to In Prod
 feat: add Washboard hero screenshot to project card
 chore: temporarily remove Parkboard card from portfolio
 ```

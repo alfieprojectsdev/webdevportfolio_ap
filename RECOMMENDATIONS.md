@@ -606,7 +606,7 @@ Create `/blog/` directory with individual HTML pages:
 /blog/
   ├── index.html (blog listing)
   ├── parkboard-case-study.html
-  ├── pipetgo-authentication.html
+  ├── marketplace-authentication.html
   └── building-window-cards.html
 ```
 
