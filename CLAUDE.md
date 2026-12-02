@@ -292,7 +292,6 @@ Types:
 
 **Recent examples:**
 ```
-chore: set marketplace status to In Prod
 feat: add Washboard hero screenshot to project card
 chore: temporarily remove Parkboard card from portfolio
 ```
