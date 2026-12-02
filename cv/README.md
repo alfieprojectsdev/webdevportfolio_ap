@@ -327,7 +327,7 @@ Use semantic commit messages:
 git commit -m "feat(cv): add Washboard project to production section"
 
 # Fixing errors
-git commit -m "fix(cv): correct PipetGo tech stack listing"
+git commit -m "fix(cv): correct marketplace tech stack listing"
 
 # Updating contact info
 git commit -m "chore(cv): update email address"
