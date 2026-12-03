@@ -291,7 +291,7 @@
                             </div>
                             <div class="detail-item">
                                 <span class="detail-label">Stage:</span>
-                                <span class="detail-value">In production since 4 November 2026: the Bernese workflow runs the core processing step of PHIVOLCS' production GNSS solutions. Its first run solved LUZON January 2026 (31 of 31 days), and the PHREF 2025 year has been reprocessed through it (360 of 360 planned days). Field ops is deployed, and computed velocities match PHIVOLCS' MATLAB output. Ingestion is about 30% built; the documentation portal hasn't started. 1,297 commits so far.</span>
+                                <span class="detail-value">In production since 4 November 2026: the Bernese workflow runs the core processing step of PHIVOLCS' production GNSS solutions. Its first run solved LUZON January 2026 (31 of 31 days), and the PHREF 2025 year has been reprocessed through it (360 of 360 planned days). The field-ops PWA is in alpha testing. The real-time monitor's core is built, but the full system is still months away. Computed velocities match PHIVOLCS' MATLAB output. Ingestion is about 30% built; the documentation portal hasn't started. 1,297 commits so far.</span>
                             </div>
                         </div>
                         <div class="tech-stack">
@@ -377,7 +377,7 @@
                     </li>
                     <li class="compact-item">
                         <a href="https://github.com/alfieprojectsdev/ugt" target="_blank" rel="noopener noreferrer" class="compact-link">UGT (Chaotic Circuits)</a>
-                        <span class="compact-desc">Python/LaTeX reconstruction of a 2004 undergraduate physics thesis — Lyapunov exponents and bifurcation solvers.</span>
+                        <span class="compact-desc">Reruns my 2004 undergraduate physics thesis on a forced chaotic circuit in Python and JAX. The rerun found the exact parameter the 2004 code used: R_c = 1/0.6 reproduces all seven of the thesis's plateau values to 0.0035 bits rms, while the 1.67 printed in the thesis misses by 0.043. It also showed float32 flips the sign of the Lyapunov exponent at 2 of 200 test points, so everything now runs in float64. The full 2004 sweep (35,840 exponents, 2^15 steps each) takes about four minutes on a laptop CPU.</span>
                     </li>
                 </ul>
             </div>
