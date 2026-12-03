@@ -13,14 +13,10 @@ Static portfolio website showcasing Alfie Pelicano's web development projects. P
 
 ### Featured Projects
 
-The site currently showcases:
-- **B2B Services Marketplace** (private repo) - RFQ-based B2B services marketplace (not e-commerce) supporting three pricing modes (QUOTE_REQUIRED, FIXED, HYBRID) with multi-role authorization (In Production / UAT)
-- **Carpool Coordinator** - Community carpooling platform (In Production)
-- **Window Cards Generator** - Math worksheet generator (In Production)
-- **Washboard** - Car wash queue/booking system (In Production)
-- **Drive Archaeologist** - GNSS data organization CLI (Active Development)
-- **NightCoder Orchestrator** - ADR-to-patch automation with local LLMs (Active Development)
-- **SciWriter Orchestrator** - Research note to manuscript pipeline (Active Development)
+The site currently showcases (check `index.html` before relying on this list):
+- Platforms & production work (lead cards): **B2B Services Marketplace** (private repo, In Production), **ArtPortfolio** (In Production), **Patas** (meeting-spot picker, Live)
+- Earth science & field automation: **MOVE Faults**, **EIL Hazard Suite**
+- Also Built (compact list): Drive Archaeologist, PHAST, Window Cards Generator, ISPHDB, UGT (Chaotic Circuits)
 
 **Note:** Parkboard was temporarily removed (commented out in index.html:116-156) — refactoring in progress.
 
