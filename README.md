@@ -21,11 +21,10 @@ I work at the intersection of earth science and software engineering — process
 
 | Project | Description | Status |
 |---|---|---|
-| **[MOVE Faults](https://github.com/alfieprojectsdev/movefaults)** | Flagship GNSS automation monorepo — Celery-backed distributed task queue, NMEA TCP streaming, offline React field app | Active Dev |
+| **[MOVE Faults](https://github.com/alfieprojectsdev/movefaults)** | GNSS automation monorepo: Bernese 5.4 workflow (in production since 2026-11-04), real-time NMEA monitor, offline field-ops PWA, Celery ingestion (in progress) | In Production |
 | **[EIL Hazard Suite](https://github.com/alfieprojectsdev/eil-viz)** | Decoupled geohazard system: EIL-Calc headless spatial processing engine + EIL-Viz React ground-truth visualizer | Active Dev |
-| **[PHAST](https://github.com/alfieprojectsdev/phat)** | Chrome Extension injecting GIS controls into Leaflet maps; auto-generates official PHIVOLCS hazard assessment text | In Production |
+| **[PHAST](https://github.com/alfieprojectsdev/phast)** | Chrome Extension injecting GIS controls into Leaflet maps; auto-generates official PHIVOLCS hazard assessment text | In Production |
 | **[SIPAT](https://github.com/alfieprojectsdev/sipat)** | Open-source CAPI alternative for field researchers — offline-first, complex survey logic, audio transcription | Active Dev |
-| **[Drive Archaeologist](https://github.com/alfieprojectsdev/drive-archaeologist)** | Python CLI for excavating and organizing legacy GNSS data (RINEX), deduplication, migration scripts | Active Dev |
 
 ### 💻 Full-Stack Platforms & Civic Tech
 

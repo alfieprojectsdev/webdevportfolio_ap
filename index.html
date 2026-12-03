@@ -287,11 +287,11 @@
                             </div>
                             <div class="detail-item">
                                 <span class="detail-label">Solution:</span>
-                                <span class="detail-value">Celery and Redis ingestion handling Hatanaka decompression and MD5 deduplication into PostgreSQL with PostGIS and TimescaleDB. A Python wrapper drives Bernese non-interactively from Jinja2 templates. A real-time monitor reads NMEA 0183 over TCP, with a high-pass filter that corrects firmwares reporting velocity in the displacement field. Field crews log site visits in an offline PWA that generates its own UUIDs, so a submission over a bad connection cannot duplicate itself.</span>
+                                <span class="detail-value">A Python wrapper drives Bernese GNSS Software 5.4 non-interactively from Jinja2 templates, resumes a run at the day it stopped, and reports the stations and days a run drops without failing. A real-time monitor reads NMEA 0183 over TCP and decides per receiver whether to trust its displacement field, because some firmwares echo velocity there when the ground is quiet. Field crews log site visits in an offline PWA that generates its own UUIDs, so a submission over a bad connection can't duplicate itself. Celery and Redis ingestion into PostgreSQL with PostGIS and TimescaleDB is still being built.</span>
                             </div>
                             <div class="detail-item">
                                 <span class="detail-label">Stage:</span>
-                                <span class="detail-value">Phased rollout. Geodetic database and documentation portal are done. Field ops, RINEX QC and the IGS downloader are in progress. The Bernese workflow has completed research and is being built.</span>
+                                <span class="detail-value">In production since 4 November 2026: the Bernese workflow runs the core processing step of PHIVOLCS' production GNSS solutions. Its first run solved LUZON January 2026 (31 of 31 days), and the PHREF 2025 year has been reprocessed through it (360 of 360 planned days). Field ops is deployed, and computed velocities match PHIVOLCS' MATLAB output. Ingestion is about 30% built; the documentation portal hasn't started. 1,297 commits so far.</span>
                             </div>
                         </div>
                         <div class="tech-stack">
@@ -329,11 +329,11 @@
                             </div>
                             <div class="detail-item">
                                 <span class="detail-label">Solution:</span>
-                                <span class="detail-value">EIL-Calc takes a parcel polygon, resolves the best available elevation data (5 m IfSAR, 30 m SRTM as fallback) and runs two independent checks: how much ground inside the parcel sits above 16 degrees, and whether debris from the highest peak within about a kilometre could travel far enough to reach it. EIL-Viz renders the slope grid and the steepest-descent runout paths so an assessor can review the reasoning rather than just the verdict.</span>
+                                <span class="detail-value">EIL-Calc takes a parcel polygon, resolves the best available elevation data (5 m IfSAR, 30 m SRTM as fallback) and runs two independent checks: what share of the lot is steeper than 16 degrees, with a review band from 14 to 16, and whether debris from any peak within 1 km of the lot's edge, assumed to travel three times its fall height, could reach it. EIL-Viz shows the verdict first, then a slope heatmap, a plan view of the runout paths and an elevation profile for each, so an assessor can check the reasoning rather than just the verdict. PHAST sends it the parcel an assessor drew on the assessment map.</span>
                             </div>
                             <div class="detail-item">
                                 <span class="detail-label">Stage:</span>
-                                <span class="detail-value">EIL-Calc agrees with assessor ground truth on about 90% of 50 test parcels. An earlier version returned CERTIFIED SAFE when the analysis failed outright; it refuses to answer now.</span>
+                                <span class="detail-value">An earlier version returned CERTIFIED SAFE when the analysis failed outright; it refuses to answer now, and the service won't start without elevation data. In October 2026 the runout check was changed to measure distance straight to the lot's edge, as the assessors' method does, so the earlier ground-truth result (about 90% agreement on 50 assessor-labelled parcels) has to be rerun, now on 59.</span>
                             </div>
                         </div>
                         <div class="tech-stack">
@@ -345,12 +345,6 @@
                             <span class="tech-tag">Spatial Analysis</span>
                         </div>
                         <div class="project-links">
-                            <a href="https://github.com/alfieprojectsdev/eil-calc" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="EIL-Calc GitHub repository (opens in new tab)">
-                                <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                                </svg>
-                                EIL-Calc
-                            </a>
                             <a href="https://github.com/alfieprojectsdev/eil-viz" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="EIL-Viz GitHub repository (opens in new tab)">
                                 <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                                     <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
@@ -370,12 +364,8 @@
                 <h3 class="project-category-title">Also Built</h3>
                 <ul class="compact-list">
                     <li class="compact-item">
-                        <a href="https://github.com/alfieprojectsdev/drive-archaeologist" target="_blank" rel="noopener noreferrer" class="compact-link">Drive Archaeologist</a>
-                        <span class="compact-desc">Python CLI for excavating and normalizing legacy GNSS data off drives with inconsistent structure.</span>
-                    </li>
-                    <li class="compact-item">
-                        <a href="https://github.com/alfieprojectsdev/phat" target="_blank" rel="noopener noreferrer" class="compact-link">PHAST</a>
-                        <span class="compact-desc">Chrome extension for hazard assessors. Injects GIS controls into the assessment map, hands a drawn parcel to the EIL stack, and generates hazard report text from the assessment table as edited rather than from raw database values. Its rule engine maps section by section to a human-readable logic guide, so a policy change points at the file that implements it. Absorbs the earlier standalone HAR automation pipeline.</span>
+                        <a href="https://github.com/alfieprojectsdev/phast" target="_blank" rel="noopener noreferrer" class="compact-link">PHAST</a>
+                        <span class="compact-desc">Chrome extension for PHIVOLCS hazard assessors, at release v1.5.0. Adds overlay and KML import tools to the assessment map, sends a drawn parcel to EIL-Viz, and drafts hazard report text from the assessment table as edited rather than from raw database values. It also ticks the matching recommendations in the assessment system's library and suggests the towns an unnamed fault crosses. Its rule engine maps section by section to a human-readable logic guide, so a policy change points at the file that implements it.</span>
                     </li>
                     <li class="compact-item">
                         <a href="https://github.com/alfieprojectsdev/windowcards" target="_blank" rel="noopener noreferrer" class="compact-link">Window Cards Generator</a>

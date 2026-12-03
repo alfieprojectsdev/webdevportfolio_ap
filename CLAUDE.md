@@ -16,7 +16,7 @@ Static portfolio website showcasing Alfie Pelicano's web development projects. P
 The site currently showcases (check `index.html` before relying on this list):
 - Platforms & production work (lead cards): **B2B Services Marketplace** (private repo, In Production), **ArtPortfolio** (In Production), **Patas** (meeting-spot picker, Live)
 - Earth science & field automation: **MOVE Faults**, **EIL Hazard Suite**
-- Also Built (compact list): Drive Archaeologist, PHAST, Window Cards Generator, ISPHDB, UGT (Chaotic Circuits)
+- Also Built (compact list): PHAST, Window Cards Generator, ISPHDB, UGT (Chaotic Circuits)
 
 **Note:** Parkboard was temporarily removed (commented out in index.html:116-156) — refactoring in progress.
 
